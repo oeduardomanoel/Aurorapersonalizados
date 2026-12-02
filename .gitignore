@@ -1,0 +1,10 @@
+# Impeccable runtime/working files (mocks, build state, review captures)
+.impeccable/mocks/
+.impeccable/build/
+.impeccable/review/
+.impeccable/questions/
+.impeccable/config.local.json
+.impeccable/prompts/
+.impeccable/*.json
+.impeccable/brief-body.md
+assets/plates/*.png.json
