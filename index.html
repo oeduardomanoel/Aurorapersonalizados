@@ -6,7 +6,9 @@
 <title>Aurora Personalizados · peças em resina feitas à mão</title>
 <meta name="description" content="Chaveiros, canetas, marca-páginas e dominós em resina, feitos à mão com o seu nome e as suas cores. Encomende pelo WhatsApp.">
 <meta name="theme-color" content="#f8e3d9">
-<link rel="preload" href="assets/fonts/mynerve-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/playwrite-br.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/plates/pegboard.webp" as="image" type="image/webp">
+<link rel="preload" href="assets/plates/logo.webp" as="image" type="image/webp" fetchpriority="high">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -14,7 +16,7 @@
 
   <div class="stand">
     <header class="topbar">
-      <a class="topbar-mark" href="#" aria-label="Aurora Personalizados, início"><img src="assets/plates/topbar-mark.png" alt="" width="1536" height="1024"></a>
+      <a class="topbar-mark" href="#" aria-label="Aurora Personalizados, início"><img src="assets/plates/topbar-mark.webp" alt="" width="630" height="420"></a>
       <span class="topbar-divider" aria-hidden="true"></span>
       <a class="topbar-handle" href="https://www.instagram.com/aurorapersonallizado/" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg>
@@ -23,30 +25,30 @@
     </header>
 
     <h1 class="logo">
-      <img src="assets/plates/logo.png" alt="Aurora" width="1536" height="1024">
+      <img src="assets/plates/logo.webp" alt="Aurora" width="930" height="500" fetchpriority="high">
       <span class="logo-sub">Personalizados</span>
     </h1>
 
     <ul class="pieces" aria-label="Peças avulsas">
       <li><button class="piece piece-chaveiro" type="button" data-item="Chaveiro inicial" data-price="16">
-        <img src="assets/plates/piece-chaveiro.png" alt="Chaveiro de resina em formato de letra A, com flores e folha de ouro" width="1024" height="1536">
-        <span class="tag"><span class="tag-name">Chaveiro inicial</span> <span class="tag-price">R$ 16</span></span>
+        <img src="assets/plates/piece-chaveiro.webp" alt="Chaveiro de resina em formato de letra A, com flores e folha de ouro" width="532" height="1000" fetchpriority="high">
+        <span class="tag"><span class="tag-name"><span class="tag-full">Chaveiro inicial</span><span class="tag-short" aria-hidden="true">Chaveiro</span></span> <span class="tag-price">R$ 16</span><svg class="tag-heart" viewBox="0 0 20 18" aria-hidden="true"><path fill="currentColor" d="M10 18C4 13 0 10 0 5.5A5 5 0 0 1 10 3a5 5 0 0 1 10 2.5C20 10 16 13 10 18z"/></svg></span>
       </button></li>
       <li><button class="piece piece-caneta" type="button" data-item="Caneta personalizada" data-price="12">
-        <img src="assets/plates/piece-caneta.png" alt="Caneta de resina rosa com o nome Amanda e folha de ouro" width="1024" height="1536">
-        <span class="tag"><span class="tag-name">Caneta personalizada</span> <span class="tag-price">R$ 12</span></span>
+        <img src="assets/plates/piece-caneta.webp" alt="Caneta de resina rosa com o nome Amanda e folha de ouro" width="373" height="1000" fetchpriority="high">
+        <span class="tag"><span class="tag-name"><span class="tag-full">Caneta personalizada</span><span class="tag-short" aria-hidden="true">Caneta</span></span> <span class="tag-price">R$ 12</span><svg class="tag-heart" viewBox="0 0 20 18" aria-hidden="true"><path fill="currentColor" d="M10 18C4 13 0 10 0 5.5A5 5 0 0 1 10 3a5 5 0 0 1 10 2.5C20 10 16 13 10 18z"/></svg></span>
       </button></li>
       <li><button class="piece piece-marca" type="button" data-item="Marca-página" data-price="20">
-        <img src="assets/plates/piece-marca.png" alt="Marca-página de resina com flores prensadas e pingente de franja vinho" width="1024" height="1536">
-        <span class="tag"><span class="tag-name">Marca-página</span> <span class="tag-price">R$ 20</span></span>
+        <img src="assets/plates/piece-marca.webp" alt="Marca-página de resina com flores prensadas e pingente de franja vinho" width="667" height="1000" fetchpriority="high">
+        <span class="tag"><span class="tag-name"><span class="tag-full">Marca-página</span><span class="tag-short" aria-hidden="true">Marca-página</span></span> <span class="tag-price">R$ 20</span><svg class="tag-heart" viewBox="0 0 20 18" aria-hidden="true"><path fill="currentColor" d="M10 18C4 13 0 10 0 5.5A5 5 0 0 1 10 3a5 5 0 0 1 10 2.5C20 10 16 13 10 18z"/></svg></span>
       </button></li>
       <li><button class="piece piece-domino" type="button" data-item="Dominó personalizado" data-price="120">
-        <img src="assets/plates/piece-domino.png" alt="Peça de dominó em resina com coração e pontos dourados" width="1024" height="1536">
-        <span class="tag"><span class="tag-name">Dominó personalizado</span> <span class="tag-price">R$ 120</span></span>
+        <img src="assets/plates/piece-domino.webp" alt="Peça de dominó em resina com coração e pontos dourados" width="722" height="1000" fetchpriority="high">
+        <span class="tag"><span class="tag-name"><span class="tag-full">Dominó personalizado</span><span class="tag-short" aria-hidden="true">Dominó</span></span> <span class="tag-price">R$ 120</span><svg class="tag-heart" viewBox="0 0 20 18" aria-hidden="true"><path fill="currentColor" d="M10 18C4 13 0 10 0 5.5A5 5 0 0 1 10 3a5 5 0 0 1 10 2.5C20 10 16 13 10 18z"/></svg></span>
       </button></li>
     </ul>
 
-    <img class="clip" src="assets/plates/clip.png" alt="" width="1024" height="1024">
+    <img class="clip" src="assets/plates/clip.webp" alt="" width="240" height="240">
     <form class="slip" id="encomenda" aria-labelledby="slip-title" novalidate>
       <h2 class="slip-title" id="slip-title">Talão de encomenda</h2>
       <div class="rule" aria-hidden="true"><svg viewBox="0 0 20 18"><path fill="currentColor" d="M10 18C4 13 0 10 0 5.5A5 5 0 0 1 10 3a5 5 0 0 1 10 2.5C20 10 16 13 10 18z"/></svg></div>
@@ -63,19 +65,26 @@
         </select>
       </label>
       <label class="field field-nome"><span class="field-label">Nome:</span>
-        <input name="nome" id="nome" type="text" placeholder="Amanda" autocomplete="off" maxlength="40">
+        <input name="nome" id="nome" type="text" placeholder="ex.: Amanda" autocomplete="off" maxlength="40">
       </label>
       <label class="field field-cores"><span class="field-label">Cores:</span>
-        <input name="cores" id="cores" type="text" placeholder="rosa e dourado" autocomplete="off" maxlength="60">
+        <input name="cores" id="cores" type="text" placeholder="ex.: rosa e dourado" autocomplete="off" maxlength="60">
       </label>
+      <div class="swatches" role="group" aria-label="Sugestões de cor">
+        <button type="button" class="swatch" data-color="rosa" style="--c:#e8a3b4" aria-label="rosa"></button>
+        <button type="button" class="swatch" data-color="dourado" style="--c:#c99a3e" aria-label="dourado"></button>
+        <button type="button" class="swatch" data-color="vinho" style="--c:#7a1832" aria-label="vinho"></button>
+        <button type="button" class="swatch" data-color="azul" style="--c:#3d4fa3" aria-label="azul"></button>
+        <button type="button" class="swatch" data-color="lilás" style="--c:#a98bc9" aria-label="lilás"></button>
+      </div>
       <button class="send" type="submit">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3z"/></svg>
         Enviar pelo WhatsApp
       </button>
     </form>
 
-    <img class="kits-pin kits-pin-l" src="assets/plates/kits-pin-l.png" alt="" width="1024" height="1536">
-    <img class="kits-pin kits-pin-r" src="assets/plates/kits-pin-r.png" alt="" width="1024" height="1536">
+    <img class="kits-pin kits-pin-l" src="assets/plates/hook.webp" alt="" width="180" height="273">
+    <img class="kits-pin kits-pin-r" src="assets/plates/hook.webp" alt="" width="180" height="273">
     <section class="kits" aria-labelledby="kits-title">
       <h2 class="kits-title" id="kits-title">Kits personalizados</h2>
       <div class="rule" aria-hidden="true"><svg viewBox="0 0 20 18"><path fill="currentColor" d="M10 18C4 13 0 10 0 5.5A5 5 0 0 1 10 3a5 5 0 0 1 10 2.5C20 10 16 13 10 18z"/></svg></div>
@@ -91,7 +100,7 @@
 
   <div class="below">
     <section class="note note-how" aria-labelledby="how-title">
-      <img class="note-pin" src="assets/plates/kits-pin-l.png" alt="" width="275" height="286" loading="lazy">
+      <img class="note-pin" src="assets/plates/hook.webp" alt="" width="180" height="273" loading="lazy">
       <h2 class="note-title" id="how-title">Como encomendar</h2>
       <ol class="how-list">
         <li><p><strong>Escolha a peça.</strong> Toque nela no painel ou escolha um kit.</p></li>
@@ -102,7 +111,7 @@
     </section>
 
     <section class="note note-who" aria-labelledby="who-title">
-      <img class="note-pin" src="assets/plates/kits-pin-r.png" alt="" width="275" height="286" loading="lazy">
+      <img class="note-pin" src="assets/plates/hook.webp" alt="" width="180" height="273" loading="lazy">
       <h2 class="note-title" id="who-title">Quem está por trás da Aurora</h2>
       <p>Somos Everton e Camille. Criamos a Aurora pra transformar ideias em peças personalizadas, feitas à mão e preparadas com carinho em cada detalhe.</p>
       <p>Cada peça é derramada em resina, uma por vez, nas cores que você escolher. Por isso nenhuma sai igual à outra.</p>
@@ -112,7 +121,7 @@
     <p class="motto">Mais que presentes, são sentimentos em forma de detalhes.</p>
 
     <footer class="foot">
-      <img src="assets/plates/topbar-mark.png" alt="Aurora Personalizados" width="1536" height="1024" loading="lazy">
+      <img src="assets/plates/topbar-mark.webp" alt="Aurora Personalizados" width="630" height="420" loading="lazy">
       <a href="https://www.instagram.com/aurorapersonallizado/" target="_blank" rel="noopener">@aurorapersonallizado</a>
       <p>Imagens ilustrativas. Cada peça é feita à mão e pode variar nas cores e nos detalhes.</p>
     </footer>

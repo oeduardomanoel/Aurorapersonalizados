@@ -41,6 +41,23 @@ pieces.forEach((p) => {
 document.querySelectorAll(".kit").forEach((k) => k.addEventListener("click", () => choose(k.dataset.item)));
 peca.addEventListener("change", () => choose(peca.value, { focusName: false }));
 
+// colour dots write into the free-text Cores field (and toggle back out)
+document.querySelectorAll(".swatch").forEach((sw) => {
+  sw.setAttribute("aria-pressed", "false");
+  sw.addEventListener("click", () => {
+    const color = sw.dataset.color;
+    const list = cores.value.split(/\s*,\s*|\s+e\s+/).map((c) => c.trim()).filter(Boolean);
+    const i = list.indexOf(color);
+    if (i >= 0) list.splice(i, 1); else list.push(color);
+    cores.value = list.length > 1 ? list.slice(0, -1).join(", ") + " e " + list.at(-1) : (list[0] || "");
+    document.querySelectorAll(".swatch").forEach((s) => s.setAttribute("aria-pressed", String(list.includes(s.dataset.color))));
+  });
+});
+cores.addEventListener("input", () => {
+  const list = cores.value.toLowerCase().split(/\s*,\s*|\s+e\s+/).map((c) => c.trim());
+  document.querySelectorAll(".swatch").forEach((s) => s.setAttribute("aria-pressed", String(list.includes(s.dataset.color))));
+});
+
 form.addEventListener("submit", (e) => {
   e.preventDefault();
   const item = peca.value;
